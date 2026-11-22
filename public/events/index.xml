@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Tue, 25 Aug 2026 20:18:17 -0700</lastBuildDate>
+			<lastBuildDate>Sun, 22 Nov 2026 01:10:53 -0500</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/events/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Solar Sunday</title>
+				<link>http://localhost:1313/events/solarsunday/</link>
+				<pubDate>Sun, 22 Nov 2026 01:10:53 -0500</pubDate>
+				<guid>http://localhost:1313/events/solarsunday/</guid>
+				<description>&lt;p&gt;Solar Sunday is a solar observing event hosted by the astronomy volunteers – Ray and Kate O’Connor – at the natural tunnel state park. They are normally held on the second Sunday of the month at 11:00am – 3:00pm near the chair lift at the top of the mountain. The event itself is free, but you will have to pay the usual parking fee to pass through the gate to get to the chair lift.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Touring The Galaxy 2026</title>
 				<link>http://localhost:1313/events/touringthegalaxy/</link>

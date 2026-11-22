@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Fri, 04 Sep 2026 16:26:14 -0400</lastBuildDate>
+			<lastBuildDate>Sun, 22 Nov 2026 01:24:02 -0500</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Binocular Astronomy</title>
+				<link>http://localhost:1313/posts/binocularastronomy/</link>
+				<pubDate>Sun, 22 Nov 2026 01:24:02 -0500</pubDate>
+				<guid>http://localhost:1313/posts/binocularastronomy/</guid>
+				<description>&lt;p&gt;Many people do not think of using a pair of binoculars for astronomy, and yet almost everyone owns a pair or can borrow a pair. And when you really think about it, a pair of binoculars is nothing less than two refracting telescopes held together with a hinge. The instruments most people are familiar with are rather low magnification, somewhere between 6 and 10 power, but that is actually a good thing when it comes to hand-holding a pair of binoculars. It is also usually pretty affordable to get an entry level pair of binoculars, making them a low stakes entry point into astronomy.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Solar Sunday</title>
+				<link>http://localhost:1313/events/solarsunday/</link>
+				<pubDate>Sun, 22 Nov 2026 01:10:53 -0500</pubDate>
+				<guid>http://localhost:1313/events/solarsunday/</guid>
+				<description>&lt;p&gt;Solar Sunday is a solar observing event hosted by the astronomy volunteers – Ray and Kate O’Connor – at the natural tunnel state park. They are normally held on the second Sunday of the month at 11:00am – 3:00pm near the chair lift at the top of the mountain. The event itself is free, but you will have to pay the usual parking fee to pass through the gate to get to the chair lift.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>OnStep CG5 Conversion</title>
 				<link>http://localhost:1313/posts/onstep_cg5_conversion/</link>
@@ -46,7 +60,7 @@
 				<link>http://localhost:1313/about/</link>
 				<pubDate>Sat, 08 Aug 2026 19:22:17 -0700</pubDate>
 				<guid>http://localhost:1313/about/</guid>
-				<description>&lt;p&gt;Welcome to the site! This is mostly a companion site to the Southwest Virginia Astronomy Facebook group and page.&#xA;The purpose is to have somewhere to post more detailed content when those interested can read it. If you like what I do and would like to support me, you can do so by donating at any of the links below or by ordering from my Society6 store if you want a physical item with a picture of space taken from right here in Southwest Virginia.&lt;/p&gt;</description>
+				<description>&lt;h2 id=&#34;about-the-site&#34;&gt;About the Site&lt;a class=&#34;heading-anchor&#34; href=&#34;#about-the-site&#34; aria-label=&#34;Link to this section&#34;&gt;&lt;/a&gt;&lt;/h2&gt;&#xA;&lt;p&gt;Welcome to the site! This is mostly a companion site to the Southwest Virginia Astronomy Facebook group and page.&#xA;The purpose is to have somewhere to post more detailed content when those interested can read it. If you like what I do and would like to support me, you can do so by donating at any of the links below or by ordering from my Society6 store if you want a physical item with a picture of space taken from right here in Southwest Virginia.&lt;/p&gt;</description>
 			</item>
 	</channel>
 </rss>

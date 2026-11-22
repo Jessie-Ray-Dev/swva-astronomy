@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Fri, 04 Sep 2026 16:26:14 -0400</lastBuildDate>
+			<lastBuildDate>Sun, 22 Nov 2026 01:24:02 -0500</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Binocular Astronomy</title>
+				<link>http://localhost:1313/posts/binocularastronomy/</link>
+				<pubDate>Sun, 22 Nov 2026 01:24:02 -0500</pubDate>
+				<guid>http://localhost:1313/posts/binocularastronomy/</guid>
+				<description>&lt;p&gt;Many people do not think of using a pair of binoculars for astronomy, and yet almost everyone owns a pair or can borrow a pair. And when you really think about it, a pair of binoculars is nothing less than two refracting telescopes held together with a hinge. The instruments most people are familiar with are rather low magnification, somewhere between 6 and 10 power, but that is actually a good thing when it comes to hand-holding a pair of binoculars. It is also usually pretty affordable to get an entry level pair of binoculars, making them a low stakes entry point into astronomy.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>OnStep CG5 Conversion</title>
 				<link>http://localhost:1313/posts/onstep_cg5_conversion/</link>
