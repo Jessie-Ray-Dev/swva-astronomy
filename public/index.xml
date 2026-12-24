@@ -10,9 +10,23 @@
 		
 		
 		
-			<lastBuildDate>Sun, 22 Nov 2026 01:24:02 -0500</lastBuildDate>
+			<lastBuildDate>Wed, 23 Dec 2026 21:59:45 -0500</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Choosing A Telescope</title>
+				<link>http://localhost:1313/posts/choosingatelescope/</link>
+				<pubDate>Wed, 23 Dec 2026 21:59:45 -0500</pubDate>
+				<guid>http://localhost:1313/posts/choosingatelescope/</guid>
+				<description>&lt;p&gt;Author: Jessie Ray&lt;/p&gt;&#xA;&lt;p&gt;At the time that I am writing this article, we have Christmas coming up. That means that people will be looking for telescopes as gifts for kids or family members who are interested in astronomy. This article is intended to help you make a good decision on an optical instrument that is going to last your loved one for many years and be a joy to use. This is a complicated subject, so by necessity this article is a bit long. Please bare with me and read to the end.&lt;/p&gt;</description>
+			</item>
+			<item>
+				<title>Comet C2023 A3</title>
+				<link>http://localhost:1313/posts/cometc2023a3/</link>
+				<pubDate>Wed, 23 Dec 2026 21:41:16 -0500</pubDate>
+				<guid>http://localhost:1313/posts/cometc2023a3/</guid>
+				<description>&lt;p&gt;This is only the second comet I have seen personally and where I live I was able to see it with my naked eye, if only faintly since I wasn’t looking at peak time. It looked amazing in binoculars and once I saw that I just knew I had to get a camera on it.&lt;/p&gt;&#xA;&lt;p&gt;&lt;img src=&#34;DSLR.jpg&#34; alt=&#34;DSLR&#34; loading=&#34;lazy&#34; decoding=&#34;async&#34;&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;Since this imaging session was very spur of the moment, I just grabbed my astro-modded Canon 1000D, my cheap 18-55mm kit lens, and my $20 Walmart tripod and got to work. I was amazed that at 18mm f/3.5 and 10 seconds I was EASILY able to pull out the comet. Once I took a few shots I just knew I had to get some in sequence so I could stack them and get a cleaner image. I chose a framing that allowed me to get a pleasing shot of the Milky Way and the comet in the same frame&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Binocular Astronomy</title>
 				<link>http://localhost:1313/posts/binocularastronomy/</link>

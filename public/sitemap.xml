@@ -2,13 +2,25 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/posts/onstep_cg5_conversion/</loc>
-    <lastmod>2026-09-04T16:26:14-04:00</lastmod>
+    <loc>http://localhost:1313/posts/choosingatelescope/</loc>
+    <lastmod>2026-12-23T21:59:45-05:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/</loc>
-    <lastmod>2026-09-04T16:26:14-04:00</lastmod>
+    <lastmod>2026-12-23T21:59:45-05:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/</loc>
+    <lastmod>2026-12-23T21:59:45-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/cometc2023a3/</loc>
+    <lastmod>2026-12-23T21:41:16-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/binocularastronomy/</loc>
+    <lastmod>2026-11-22T01:24:02-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/events/solarsunday/</loc>
+    <lastmod>2026-11-22T01:10:53-05:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/posts/onstep_cg5_conversion/</loc>
     <lastmod>2026-09-04T16:26:14-04:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/posts/telescopelevelers/</loc>
