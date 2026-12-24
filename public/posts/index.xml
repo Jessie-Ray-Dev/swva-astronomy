@@ -10,9 +10,16 @@
 		
 		
 		
-			<lastBuildDate>Wed, 23 Dec 2026 21:59:45 -0500</lastBuildDate>
+			<lastBuildDate>Thu, 24 Dec 2026 13:04:13 -0500</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/posts/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Finding Objects In The NightSky</title>
+				<link>http://localhost:1313/posts/findingobjectsinthenightsky/</link>
+				<pubDate>Thu, 24 Dec 2026 13:04:13 -0500</pubDate>
+				<guid>http://localhost:1313/posts/findingobjectsinthenightsky/</guid>
+				<description>&lt;p&gt;This subject is not a complicated one, but it is one that takes some practice. Many of what we call “Deep Sky Objects”, which include things like nebulae, galaxies, and star clusters, are rather faint from our view here on Earth. While many of these objects are actually rather large, even larger than the apparent size of the Moon in the sky, they are so faint that they are difficult to find, especially for beginners. That means that sometimes you can have your binoculars or telescope right on the object you want to look at and because it is so faint you might either not see it at all or miss it the first time. So how do we find objects we can barely see? Star hopping. Star hopping is exactly what it sounds like. You locate known stars that are close to the object you want to see and you follow them until you find it. Like using the stars as an arrow pointing you in the right direction. So where do you start with this? In my opinion, you need a planisphere, a red light (to preserve your night vision) a star chart, and a pair of binoculars.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Choosing A Telescope</title>
 				<link>http://localhost:1313/posts/choosingatelescope/</link>
